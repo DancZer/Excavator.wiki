@@ -17,6 +17,7 @@ I do not want to over engineer it like other mods, but here are my tops:
 * adding consumables like torch and rail so it wouldn't be free (this will let you customize your rail type and torch type)
 * better emergency stop detection (eg. cliff, lava, water, etc)
 * particles and animations for block breaking
+* save support
 * you name it in the comments
 Please leave your feedback in the comment section!
 
