@@ -21,4 +21,7 @@ I do not want to over engineer it like other mods, but here are my tops:
 * you name it in the comments
 Please leave your feedback in the comment section!
 
+## CurseForge
+https://www.curseforge.com/minecraft/mc-mods/excavator
+
 Best Regards, DancZer
