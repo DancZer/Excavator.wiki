@@ -1,6 +1,4 @@
 ## Briefing
-Hello everybody!
-
 This is my first Minecraft Mod which I created to experiment bit with the game modding capability. I wanted to create a mod which would help me to mine in the game. I does not wanted to make it easier, but simply.
 
 The mod digs a 1x3 tunnel by adding torches and rail. It works as a hopper minecart (that is the base) and adds the digging functionality to it. So basically it collects the drops. If the hopper is full, the excavator stops.
@@ -23,5 +21,3 @@ Please leave your feedback in the comment section!
 
 ## CurseForge
 https://www.curseforge.com/minecraft/mc-mods/excavator
-
-Best Regards, DancZer
