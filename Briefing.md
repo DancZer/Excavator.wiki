@@ -11,3 +11,6 @@ The mod digs a 1x3 tunnel by adding torches and rail. It works as a hopper minec
 
 ## CurseForge
 https://www.curseforge.com/minecraft/mc-mods/excavator
+
+## Modrinth
+https://modrinth.com/mod/excavator
